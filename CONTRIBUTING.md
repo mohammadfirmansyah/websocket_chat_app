@@ -269,7 +269,7 @@ docs: update README with deployment instructions
 - Background Dark: Dark Gray (`#121212`)
 
 ### Chat Bubble Design
-- WhatsApp-style layout
+- Modern chat layout
 - Max width: 70% of screen
 - Rounded corners with one sharp corner
 - Avatar for received messages (top-left)

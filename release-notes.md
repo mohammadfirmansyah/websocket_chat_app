@@ -8,7 +8,7 @@ A modern, feature-rich real-time chat application built with **Flutter** and **S
 - **Real-Time Messaging**: Instant message delivery using Socket.IO with WebSocket protocol
 - **Auto-Start Server**: Desktop platforms automatically detect and start the server when app launches
 - **Smart Username Validation**: Real-time validation with 800ms debounce, alphanumeric enforcement, and availability checking
-- **WhatsApp-Style UI**: Modern chat bubble design with optimal spacing and intuitive layout
+- **Modern Chat UI**: Clean chat bubble design with optimal spacing and intuitive layout
 - **Avatar System**: Unique colored avatars with user initials for easy identification
 - **Typing Indicators**: Animated dots showing when other users are typing
 - **Theme Switching**: Seamless light/dark mode toggle available on both login and chat screens
@@ -48,7 +48,7 @@ A modern, feature-rich real-time chat application built with **Flutter** and **S
 
 - **Modern Design**: Clean, Material Design-inspired interface
 - **Responsive Layout**: Adapts to all screen sizes
-- **WhatsApp-Style Bubbles**: 
+- **Modern Chat Bubbles**: 
   - Time positioned at bottom-right
   - Max width 70% of screen
   - Sharp corner (top-left for received, bottom-right for sent)
@@ -119,7 +119,7 @@ This project is perfect for:
 - Prevents concurrent validation requests
 - Visual feedback with icons
 
-#### 3. WhatsApp-Style Chat Bubbles
+#### 3. Modern Chat Bubbles
 - Stack + Positioned widgets for time placement
 - MaxWidth constraint (70% screen)
 - BorderRadius with conditional sharp corners

@@ -17,7 +17,7 @@ A modern real-time chat application built with Flutter and Socket.IO. This proje
 - **Theme Switching**: Support for light and dark mode with orange accent theme (available on both login and chat screens)
 - **System Messages**: Automatic notifications for join, leave, and host changes
 - **Message Persistence**: Chat history saved using SharedPreferences
-- **Responsive Design**: Adaptive UI for various screen sizes with WhatsApp-style chat bubbles
+- **Responsive Design**: Adaptive UI for various screen sizes with modern chat bubbles
 - **Auto-login**: Session management for automatic login
 - **Host Management**: Host tracking and automatic host transfer
 - **Username Collision Detection**: Automatic logout when username is already in use

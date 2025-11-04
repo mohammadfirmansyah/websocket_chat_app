@@ -21,7 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Host management with automatic transfer
 - Server auto-start for desktop platforms
 - Web platform support with manual server start
-- WhatsApp-style chat bubble design
+- Modern chat bubble design with optimized spacing
 - Username collision detection with force logout
 - Theme toggle on both login and chat screens
 - Real-time server status monitoring
@@ -40,7 +40,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Max length enforcement at TextField level
 
 - **Chat Screen**
-  - WhatsApp-style message bubbles
+  - Modern message bubbles with optimized spacing
   - Time display at bottom-right of bubbles
   - Compact spacing and layout optimization
   - Avatars for received messages (14px radius)
@@ -127,7 +127,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Desktop and web platform support
 - Comprehensive documentation
 - Server auto-start feature
-- WhatsApp-inspired UI design
+- Modern and intuitive UI design
 - Multi-theme support
 
 ---
